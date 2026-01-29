@@ -1,0 +1,2 @@
+# smartspend
+membantu pencatatan keuangan
